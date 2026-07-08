@@ -46,7 +46,7 @@ RUN printf 'server {\n\
     }\n\
 }\n' > /etc/nginx/conf.d/default.conf
 
-RUN apk add --no-cache supervisor freetype libjpeg-turbo libpng libzip expat && \
+RUN apk add --no-cache supervisor freetype libjpeg-turbo libpng libzip expat-dev && \
     printf '[supervisord]\n\
 nodaemon=true\n\
 user=root\n\
